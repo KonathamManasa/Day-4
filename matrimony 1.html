@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrimony Registration Form</title>
+</head>
+    <form align="center">
+        <fieldset style="width: 70%; margin: auto;">
+            <legend><b>Personal Information</b></legend>
+            <table align="center" cellpadding="8">
+                <tr>
+                    <td><label>Full Name:</label></td>
+                    <td><input type="text" placeholder="Enter your name"></td>
+                </tr>
+                <tr>
+                    <td><label>Gender:</label></td>
+                    <td>
+                        <input type="radio" name="gender" value="male">Male
+                        <input type="radio" name="gender" value="female">Female
+                        <input type="radio" name="gender" value="other">Other
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Date of Birth:</label></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr>
+                    <td><label>Religion:</label></td>
+                    <td>
+                        <select>
+                            <option value="">Select Religion</option>
+                            <option value="hindu">Hindu</option>
+                            <option value="christian">Christian</option>
+                            <option value="muslim">Muslim</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Mother Tongue:</label></td>
+                    <td><input type="text" placeholder="Enter your mother tongue"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width: 70%; margin: auto;">
+            <legend><b>Contact Information</b></legend>
+            <table align="center" cellpadding="8">
+                <tr>
+                    <td><label>Email:</label></td>
+                    <td><input type="email" placeholder="Enter your email"></td>
+                </tr>
+                <tr>
+                    <td><label>Mobile Number:</label></td>
+                    <td><input type="tel" placeholder="Enter your mobile number"></td>
+                </tr>
+                <tr>
+                    <td><label>Address:</label></td>
+                    <td><textarea rows="3" cols="30" placeholder="Enter your address"></textarea></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width: 70%; margin: auto;">
+            <legend><b>Education & Occupation</b></legend>
+            <table align="center" cellpadding="8">
+                <tr>
+                    <td><label>Educational Qualification:</label></td>
+                    <td><input type="text" placeholder="Enter your qualification"></td>
+                </tr>
+                <tr>
+                    <td><label>Occupation:</label></td>
+                    <td><input type="text" placeholder="Enter your occupation"></td>
+                </tr>
+                <tr>
+                    <td><label>Upload Photo:</label></td>
+                    <td><input type="file"></td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
